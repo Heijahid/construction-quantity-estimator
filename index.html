@@ -1,0 +1,18 @@
+<!doctype html><html lang="bn"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>নির্মাণ সামগ্রী এস্টিমেটর · Concrete &amp; Brickwork Quantity Estimator</title>
+<meta name="description" content="কংক্রিটের সিমেন্ট-বালু-খোয়া এবং ইটের দেয়ালের ইট-সিমেন্ট-বালুর আনুমানিক পরিমাণ। সব ধ্রুবক পরিবর্তনযোগ্য।">
+<link rel="stylesheet" href="style.css"></head><body>
+<header><h1>নির্মাণ সামগ্রী এস্টিমেটর</h1><p>Concrete mix &amp; brickwork quantities · সব ধ্রুবক পরিবর্তনযোগ্য</p></header><main>
+<div class="card"><h3 style="margin-top:0">কংক্রিট</h3>
+<div class="grid"><div><label for="cv">কংক্রিটের আয়তন (m³)</label><input id="cv" type="number" step="any" value="1"></div>
+<div><label for="mix">মিক্স (সিমেন্ট:বালু:খোয়া)</label><select id="mix"><option value="1,1,2">1:1:2</option><option value="1,1.5,3">1:1.5:3</option><option value="1,2,4" selected>1:2:4</option><option value="1,3,6">1:3:6</option></select></div>
+<div><label for="df">ড্রাই ভলিউম ফ্যাক্টর</label><input id="df" type="number" step="0.01" value="1.54"></div><div><label for="cw">অপচয় (%)</label><input id="cw" type="number" value="5"></div></div>
+<div class="out" id="co"></div></div>
+<div class="card"><h3 style="margin-top:0">ইটের দেয়াল</h3>
+<div class="grid"><div><label for="wv">দেয়ালের আয়তন (m³)</label><input id="wv" type="number" step="any" value="1"></div>
+<div><label for="bl">ইট: দৈর্ঘ্য×প্রস্থ×পুরুত্ব (mm)</label><input id="bl" value="240,115,70"></div><div><label for="jt">জয়েন্ট (mm)</label><input id="jt" type="number" value="10"></div>
+<div><label for="mr">মর্টার (সিমেন্ট:বালু)</label><select id="mr"><option value="1,3">1:3</option><option value="1,4" selected>1:4</option><option value="1,5">1:5</option><option value="1,6">1:6</option></select></div>
+<div><label for="md">মর্টার ড্রাই ফ্যাক্টর</label><input id="md" type="number" step="0.01" value="1.27"></div><div><label for="bw">ইট অপচয় (%)</label><input id="bw" type="number" value="5"></div></div>
+<div class="out" id="bo"></div></div>
+<p class="note">সতর্কতা: এগুলো প্রচলিত rule-of-thumb মান (১ বস্তা সিমেন্ট = ৫০ kg ≈ ০.০৩৪৭ m³; কংক্রিট ড্রাই ফ্যাক্টর ১.৫৪; মর্টার ১.২৭)। ইটের মাপ ও মিক্স আপনার স্পেসিফিকেশন অনুযায়ী বদলান। প্রকল্পের চূড়ান্ত BOQ-এর জন্য নয়।</p></main>
+<footer>Open source · MIT License</footer><script src="logic.js"></script><script src="app.js"></script></body></html>
